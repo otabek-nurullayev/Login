@@ -1,0 +1,134 @@
+body{
+    margin: 0;
+   
+}
+.emailku{
+    z-index: 9999;
+    width: 300px;
+    height: 250px;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 50px 10px;
+    margin-left: 300px;
+   margin-top: -50px;
+   display: inline-block;
+}
+
+.email{
+     width: 300px;
+    height: 40px;
+    border-radius: 100px;
+
+}
+.parol{
+     width: 300px;
+    height: 40px;
+    border-radius: 100px;
+
+}
+.ism , .email , .parol{
+    box-shadow: 3px 5px 5px rgb(145, 144, 144);
+
+}
+.knopka{
+    margin-left: 5px;
+    width: 300px;
+    height: 45px;
+        background: linear-gradient(45deg, #4f46e5, #ec4899);
+
+    color: aliceblue;
+    border-radius: 80px;
+}
+input{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    word-spacing: 5px;
+    text-align: center;
+    letter-spacing: 5px;
+    padding: 5px;
+    transition: 0.3s;
+    border-color: aliceblue;
+}
+button{
+    border-color: aliceblue;
+     transition: 0.3s;
+}
+input:hover{
+box-shadow: 3px 5px 5px rgb(163, 102, 102);
+  transform: translateY(-3px);
+}
+button:hover{
+    box-shadow: 3px 5px 5px rgb(163, 102, 102);
+
+     transform: translateY(-3px);
+   
+     background: linear-gradient(45deg,#ec4899 , #4f46e5);
+}
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f0f0f0;
+}
+
+.loader {
+    max-width: 100%;
+    margin-left: -470px;
+    margin-top: 100px;
+    z-index: 999;
+  position: relative;
+  width: 800px;
+  height: 800px;
+}
+
+.loader span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 600px;
+  height: 600px;
+  border: 2px solid transparent;
+   /* Noaniq aylana shakli */
+  border-radius: 38% 62% 63% 37% / 41% 44% 56% 59%;
+  animation: animate 6s linear infinite;
+}
+
+/* Har bir halqa uchun alohida rang va tezlik */
+.loader span:nth-child(1) {
+  border-color: #e84393;
+  animation-duration: 2s;
+}
+
+.loader span:nth-child(2) {
+  border-color: rgb(59, 211, 249);
+  animation-duration: 4s;
+  /* Teskari aylanish */
+  animation-direction: reverse; 
+}
+
+.loader span:nth-child(3) {
+  border-color: #00b894;
+  animation-duration: 6s;
+}
+.loader span:nth-child(4) {
+  border-color: yellow;
+  animation-duration: 8s;
+}
+.loader span:nth-child(5) {
+  border-color: red;
+  animation-duration: 10s;
+}
+.loader span:nth-child(6) {
+  border-color: rgb(2, 250, 2);
+  animation-duration: 12s;
+}
+
+/* Aylanish animatsiyasi */
+@keyframes animate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
